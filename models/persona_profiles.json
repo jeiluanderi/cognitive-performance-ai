@@ -1,0 +1,30 @@
+{
+  "silhouette_score": 0.14840660247536402,
+  "note": "Silhouette score is low, meaning the three segments largely overlap: this dataset's lifestyle features do not show strong natural clustering. The segmentation pipeline is functional but its output should be read as exploratory only, not as a reliable persona system.",
+  "profiles": {
+    "Segment 1": {
+      "Age": 38.55,
+      "Sleep_Duration": 7.01,
+      "Stress_Level": 5.49,
+      "Daily_Screen_Time": 6.49,
+      "Caffeine_Intake": 248.83,
+      "Cognitive_Score": 58.25
+    },
+    "Segment 2": {
+      "Age": 38.51,
+      "Sleep_Duration": 7.01,
+      "Stress_Level": 5.48,
+      "Daily_Screen_Time": 6.52,
+      "Caffeine_Intake": 248.36,
+      "Cognitive_Score": 58.17
+    },
+    "Segment 3": {
+      "Age": 38.51,
+      "Sleep_Duration": 7.0,
+      "Stress_Level": 5.51,
+      "Daily_Screen_Time": 6.51,
+      "Caffeine_Intake": 249.87,
+      "Cognitive_Score": 58.08
+    }
+  }
+}

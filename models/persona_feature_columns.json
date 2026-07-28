@@ -1,0 +1,16 @@
+[
+  "Age",
+  "Sleep_Duration",
+  "Stress_Level",
+  "Daily_Screen_Time",
+  "Caffeine_Intake",
+  "Gender_Female",
+  "Gender_Male",
+  "Gender_Other",
+  "Diet_Type_Non-Vegetarian",
+  "Diet_Type_Vegan",
+  "Diet_Type_Vegetarian",
+  "Exercise_Frequency_High",
+  "Exercise_Frequency_Low",
+  "Exercise_Frequency_Medium"
+]

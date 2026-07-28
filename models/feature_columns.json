@@ -1,0 +1,57 @@
+{
+  "lifestyle_feature_cols": [
+    "Age",
+    "Sleep_Duration",
+    "Stress_Level",
+    "Daily_Screen_Time",
+    "Caffeine_Intake",
+    "Gender_Female",
+    "Gender_Male",
+    "Gender_Other",
+    "Diet_Type_Non-Vegetarian",
+    "Diet_Type_Vegan",
+    "Diet_Type_Vegetarian",
+    "Exercise_Frequency_High",
+    "Exercise_Frequency_Low",
+    "Exercise_Frequency_Medium"
+  ],
+  "full_feature_cols": [
+    "Age",
+    "Sleep_Duration",
+    "Stress_Level",
+    "Daily_Screen_Time",
+    "Caffeine_Intake",
+    "Gender_Female",
+    "Gender_Male",
+    "Gender_Other",
+    "Diet_Type_Non-Vegetarian",
+    "Diet_Type_Vegan",
+    "Diet_Type_Vegetarian",
+    "Exercise_Frequency_High",
+    "Exercise_Frequency_Low",
+    "Exercise_Frequency_Medium",
+    "Reaction_Time",
+    "Memory_Test_Score"
+  ],
+  "categorical_options": {
+    "Gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "Diet_Type": [
+      "Non-Vegetarian",
+      "Vegan",
+      "Vegetarian"
+    ],
+    "Exercise_Frequency": [
+      "High",
+      "Low",
+      "Medium"
+    ]
+  },
+  "baselines": {
+    "Reaction_Time": 399.97357875,
+    "Memory_Test_Score": 69.49835
+  }
+}

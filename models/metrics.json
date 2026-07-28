@@ -1,0 +1,60 @@
+{
+  "reg_lifestyle": {
+    "rmse": 20.875772681046158,
+    "mae": 17.65415391438794,
+    "r2": 0.17308907893380587,
+    "n_features": 14
+  },
+  "reg_full": {
+    "rmse": 4.939846532493537,
+    "mae": 3.9425227797135203,
+    "r2": 0.9536979176475624,
+    "n_features": 16
+  },
+  "clf_lifestyle": {
+    "accuracy": 0.6395625,
+    "precision_high_performer": 0.37498233215547705,
+    "recall_high_performer": 0.6635817908954478,
+    "f1_high_performer": 0.47918359974713265,
+    "threshold_cognitive_score": 75.83,
+    "n_features": 14
+  },
+  "clf_full": {
+    "accuracy": 0.9353125,
+    "precision_high_performer": 0.8083246618106139,
+    "recall_high_performer": 0.9714857428714357,
+    "f1_high_performer": 0.882426445529933,
+    "threshold_cognitive_score": 75.83,
+    "n_features": 16
+  },
+  "personas": {
+    "silhouette_score": 0.14840660247536402,
+    "note": "Silhouette score is low, meaning the three segments largely overlap: this dataset's lifestyle features do not show strong natural clustering. The segmentation pipeline is functional but its output should be read as exploratory only, not as a reliable persona system.",
+    "profiles": {
+      "Segment 1": {
+        "Age": 38.55,
+        "Sleep_Duration": 7.01,
+        "Stress_Level": 5.49,
+        "Daily_Screen_Time": 6.49,
+        "Caffeine_Intake": 248.83,
+        "Cognitive_Score": 58.25
+      },
+      "Segment 2": {
+        "Age": 38.51,
+        "Sleep_Duration": 7.01,
+        "Stress_Level": 5.48,
+        "Daily_Screen_Time": 6.52,
+        "Caffeine_Intake": 248.36,
+        "Cognitive_Score": 58.17
+      },
+      "Segment 3": {
+        "Age": 38.51,
+        "Sleep_Duration": 7.0,
+        "Stress_Level": 5.51,
+        "Daily_Screen_Time": 6.51,
+        "Caffeine_Intake": 249.87,
+        "Cognitive_Score": 58.08
+      }
+    }
+  }
+}
